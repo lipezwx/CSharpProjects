@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/icon.png" width="128" alt="CSharpLab icon">
+
 # C# Projects
 
 **Windows desktop apps in C#: IoT and industrial control, networking and productivity.**
